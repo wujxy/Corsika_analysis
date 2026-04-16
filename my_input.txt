@@ -1,0 +1,25 @@
+RUNNR   1                              run number
+EVTNR   1                              number of first shower event
+NSHOW   1                              number of showers to generate
+PRMPAR  14                             particle type (14=p+n)
+ESLOPE  -2.7                           slope of primary energy spectrum
+ERANGE  1.E5  1.E5                     energy range (GeV)
+THETAP  0.  0.                         zenith angle (degree)
+PHIP    -180.  180.                    azimuth angle (degree)
+SEED    1   0   0                      seed for random numbers
+SEED    2   0   0                      seed for random numbers
+OBSLEV  110.E2                         observation level (1100 m)
+FIXCHI  0.                             starting altitude
+MAGNET  20.0  42.8                     magnetic field
+HADFLG  0  0  0  0  0  2               hadronic interaction flags
+ECUTS   0.3  0.3  0.003  0.003         energy cuts
+MUADDI  T                              additional muon info
+MUMULT  T                              muon multiple scattering
+ELMFLG  T   T                          em. interaction flags
+RADNKG  200.E2                         outer radius for NKG
+LONGI   T  10.  T  T                   longitudinal distribution
+MAXPRT  1                              max. number of printed events
+DIRECT  /home/NagaiYoru/Toy/cosmo_ray_sim/analysis/output    # ← 这里指定输出目录
+USER    test                           user
+DEBUG   F  6  F  1000000               debug flag
+EXIT                                   terminates input
